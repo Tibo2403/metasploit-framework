@@ -1,5 +1,7 @@
 # Metasploit Framework
 
+This repository is Tibo2403’s fork of [rapid7/metasploit-framework](https://github.com/rapid7/metasploit-framework). The project documentation below is maintained upstream.
+
 The Metasploit Framework is an open-source tool released under a BSD-style license. For detailed licensing information, refer to the `COPYING` file.
 
 ## Latest Version
